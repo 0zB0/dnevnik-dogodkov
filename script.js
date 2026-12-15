@@ -3,7 +3,7 @@
 // Stanje aplikacije je seznam dogodkov (spremenljivka dogodki).
 // Pravilo: najprej spremenimo stanje, ga shranimo, nato iz njega znova narišemo seznam (prikazi).
 
-const KLJUC = 'dogodki';   // ime zapisa v localStorage
+const KLJUC = 'dogodki-vajaA';   // ime zapisa v localStorage
 
 // Elementi strani (DOM), ki jih potrebujemo
 const obrazec = document.querySelector('#obrazec');
