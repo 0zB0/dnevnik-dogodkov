@@ -42,7 +42,7 @@ Tukaj v README (ikona svinčnika) izpolnite tabelo:
 | --- | --- | --- | --- |
 | 1 | `.seznam` išče razred, seznam pa ima ID. | Uporabi `#seznam` v `querySelector()`. | Odpri prazno stran in dodaj A → Števec 0 → 1, prikazan je `20. 12. 2026 – A` brez napake pri izrisu. |
 | 2 | Neposreden zapis objekta ustvari `[object Object]`. | Pred zapisom uporabi `JSON.stringify(dogodki)`. | Dodaj A, osveži, izbriši in znova osveži → Po osvežitvi je A v seznamu in v prebranem JSON, po izbrisu je v shrambi `[]` in števec kaže 0. |
-| 3 | | | |
+| 3 | Primerjava nazivov uredi seznam po abecedi. | Primerjaj `a.datum` in `b.datum` v obliki `YYYY-MM-DD`. | Dodaj A za 20. 12. 2026 in Z za 19. 12. 2026 → Po osvežitvi je prvi Z (19. 12.), drugi A (20. 12.). |
 
 Če ste uporabljali AI, dodajte kratek **dnevnik rabe AI**: datum, orodje, povzetek poziva, kaj ste prevzeli in kako ste preverili.
 
@@ -67,3 +67,4 @@ MIT – glejte `LICENSE`.
 | 18. 12. 2026 | Codex | Ustvari zasebno kopijo, razloži aplikacijo in uredi dokumentacijo. | Kopija, opis vzrokov napak in načrt preizkusov. | Codex je primerjal veji na GitHubu, pregledal HTML in JS ter preveril povezave. Preizkusi v brskalniku še sledijo. |
 | 18. 12. 2026 | Codex | Izvedi in dokumentiraj korak 1 po načrtu. | Uporabi `#seznam` v `querySelector()`. | Chromium prek Playwright. [Odpri prazno stran in dodaj A](commit_zgodovina/2026-12-18_17-38_seznam.md) |
 | 18. 12. 2026 | Codex | Izvedi in dokumentiraj korak 2 po načrtu. | Pred zapisom uporabi `JSON.stringify(dogodki)`. | Chromium prek Playwright. [Dodaj A, osveži, izbriši in znova osveži](commit_zgodovina/2026-12-18_17-38_shramba.md) |
+| 18. 12. 2026 | Codex | Izvedi in dokumentiraj korak 3 po načrtu. | Primerjaj `a.datum` in `b.datum` v obliki `YYYY-MM-DD`. | Chromium prek Playwright. [Dodaj A za 20. 12. 2026 in Z za 19. 12. 2026](commit_zgodovina/2026-12-18_17-38_datum.md) |
