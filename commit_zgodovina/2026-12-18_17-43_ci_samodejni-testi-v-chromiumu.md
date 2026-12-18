@@ -5,6 +5,10 @@ summary: "GitHub Actions ponovi preizkuse ključnih funkcij."
 planning_artifact: docs/plans/done/2026-12-18_ci.md
 ---
 
+# CI – Samodejni testi v Chromiumu
+
+[Commit](https://github.com/0zB0/dnevnik-dogodkov/commit/684b57d)
+
 ## Vzrok in spremembe
 
 [Načrt](../docs/plans/done/2026-12-18_ci.md) prenaša lokalne preizkuse v CI. Workflow ima en posel z dovoljenjem za branje. Paket Playwright in njegove različice določa package-lock.json. Testi uporabljajo začasni lokalni strežnik. .gitignore izključuje odvisnosti in rezultate.

@@ -5,6 +5,10 @@ summary: "Pred zapisom uporabi `JSON.stringify(dogodki)`."
 planning_artifact: docs/plans/done/2026-12-18_vaja-a.md
 ---
 
+# Težava 2 – Dogodki po osvežitvi izginejo
+
+[Commit](https://github.com/0zB0/dnevnik-dogodkov/commit/5e48ec8)
+
 ## Vzrok in spremembe
 
 [Korak 2](../docs/plans/done/2026-12-18_vaja-a.md) · script.js

@@ -5,6 +5,10 @@ summary: "Loči navodila za oddajo, ugotovitve iz kode in preizkuse."
 planning_artifact: docs/plans/done/2026-12-18_vaja-a.md
 ---
 
+# Dokumentacija – Načrt in preverjanje Vaje A
+
+[Commit](https://github.com/0zB0/dnevnik-dogodkov/commit/a09617e)
+
 ## Vzrok in spremembe
 
 Izhodišče je zasebna kopija različice `7347e7b`. [Načrt](../docs/plans/done/2026-12-18_vaja-a.md) v koraku 0 uvaja zapisovanje preverjanj.

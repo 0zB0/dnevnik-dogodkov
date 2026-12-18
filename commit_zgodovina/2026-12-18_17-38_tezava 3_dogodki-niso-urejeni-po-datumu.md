@@ -5,6 +5,10 @@ summary: "Primerjaj `a.datum` in `b.datum` v obliki `YYYY-MM-DD`."
 planning_artifact: docs/plans/done/2026-12-18_vaja-a.md
 ---
 
+# Težava 3 – Dogodki niso urejeni po datumu
+
+[Commit](https://github.com/0zB0/dnevnik-dogodkov/commit/8247ce8)
+
 ## Vzrok in spremembe
 
 [Korak 3](../docs/plans/done/2026-12-18_vaja-a.md) · script.js

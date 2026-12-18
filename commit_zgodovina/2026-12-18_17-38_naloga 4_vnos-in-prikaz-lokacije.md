@@ -5,6 +5,10 @@ summary: "Dodaj polje Lokacija in njegovo vrednost shrani ter prikaži ob dogodk
 planning_artifact: docs/plans/done/2026-12-18_vaja-a.md
 ---
 
+# Naloga 4 – Vnos, shranjevanje in prikaz lokacije
+
+[Commit](https://github.com/0zB0/dnevnik-dogodkov/commit/ab09e8b)
+
 ## Vzrok in spremembe
 
 [Korak 4](../docs/plans/done/2026-12-18_vaja-a.md) · index.html in script.js
