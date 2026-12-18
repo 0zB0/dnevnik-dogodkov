@@ -1,5 +1,9 @@
 # Dnevnik dogodkov – vaja A: Beri, zaženi, spremeni
 
+> **Rešitev** · Vse tri napake so odpravljene. Neobvezna lokacija se shrani skupaj z dogodkom. [Rezultati preverjanj](#4-zapišite-kaj-ste-naredili) so v tabeli spodaj.
+
+## Izvirna navodila za vajo
+
 Repozitorij za vajo A pri predmetu **Spletno programiranje (SP)**, Alma Mater Europaea, 2026/27. Aplikacija je ista kot v predavanjih, le da so v `script.js` **tri napake**.
 
 Vse delate v brskalniku: na GitHubu (spletni vmesnik) in v DevTools (F12). Ničesar ni treba nameščati.
@@ -58,13 +62,13 @@ MIT – glejte `LICENSE`.
 
 ## Delovni zapisi za Vajo A
 
-[Opis aplikacije](CONTEXT.md) · [Načrt in preizkusi](docs/plans/active/2026-12-18_vaja-a.md) · [Zgodovina sprememb](commit_zgodovina/)
+[Opis aplikacije](CONTEXT.md) · [Načrt in preizkusi](docs/plans/done/2026-12-18_vaja-a.md) · [Zgodovina sprememb](commit_zgodovina/)
 
 ### Dnevnik rabe AI
 
 | Datum | Orodje | Povzetek poziva | Prevzeto | Preverjanje |
 |---|---|---|---|---|
-| 18. 12. 2026 | Codex | Ustvari zasebno kopijo, razloži aplikacijo in uredi dokumentacijo. | Kopija, opis vzrokov napak in načrt preizkusov. | Codex je primerjal veji na GitHubu, pregledal HTML in JS ter preveril povezave. Preizkusi v brskalniku še sledijo. |
+| 18. 12. 2026 | Codex | Ustvari zasebno kopijo, razloži aplikacijo in uredi dokumentacijo. | Kopija, opis vzrokov napak in načrt preizkusov. | Codex je primerjal veji na GitHubu, pregledal HTML in JS ter preveril povezave. Takrat aplikacija še ni bila preizkušena. |
 | 18. 12. 2026 | Codex | Izvedi in dokumentiraj korak 1 po načrtu. | Uporabi `#seznam` v `querySelector()`. | Chromium prek Playwright. [Odpri prazno stran in dodaj A](commit_zgodovina/2026-12-18_17-38_seznam.md) |
 | 18. 12. 2026 | Codex | Izvedi in dokumentiraj korak 2 po načrtu. | Pred zapisom uporabi `JSON.stringify(dogodki)`. | Chromium prek Playwright. [Dodaj A, osveži, izbriši in znova osveži](commit_zgodovina/2026-12-18_17-38_shramba.md) |
 | 18. 12. 2026 | Codex | Izvedi in dokumentiraj korak 3 po načrtu. | Primerjaj `a.datum` in `b.datum` v obliki `YYYY-MM-DD`. | Chromium prek Playwright. [Dodaj A za 20. 12. 2026 in Z za 19. 12. 2026](commit_zgodovina/2026-12-18_17-38_datum.md) |

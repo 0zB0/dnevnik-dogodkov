@@ -2,12 +2,12 @@
 category: docs
 title: "docs: Uredi načrt in zgodovino preverjanj za Vajo A"
 summary: "Loči navodila za oddajo, ugotovitve iz kode in preizkuse."
-planning_artifact: docs/plans/active/2026-12-18_vaja-a.md
+planning_artifact: docs/plans/done/2026-12-18_vaja-a.md
 ---
 
 ## Vzrok in spremembe
 
-Izhodišče je zasebna kopija različice `7347e7b`. [Načrt](../docs/plans/active/2026-12-18_vaja-a.md) v koraku 0 uvaja zapisovanje preverjanj.
+Izhodišče je zasebna kopija različice `7347e7b`. [Načrt](../docs/plans/done/2026-12-18_vaja-a.md) v koraku 0 uvaja zapisovanje preverjanj.
 
 - AGENTS.md in predloga določata postopek za naslednje spremembe.
 - CONTEXT.md opisuje pot podatkov in vzroke napak.
