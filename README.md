@@ -74,10 +74,11 @@ MIT – glejte `LICENSE`.
 | 18. 12. 2026 | Codex | Izvedi in dokumentiraj korak 3 po načrtu. | Primerjaj `a.datum` in `b.datum` v obliki `YYYY-MM-DD`. | Chromium prek Playwright. [Dodaj A za 20. 12. 2026 in Z za 19. 12. 2026](commit_zgodovina/2026-12-18_17-38_datum.md) |
 | 18. 12. 2026 | Codex | Izvedi in dokumentiraj korak 4 po načrtu. | Dodaj polje Lokacija in njegovo vrednost shrani ter prikaži ob dogodku. | Chromium prek Playwright. [Vnesi Maribor, osveži in preveri še starejši zapis](commit_zgodovina/2026-12-18_17-38_lokacija.md) |
 | 18. 12. 2026 | Codex | Dodaj preprost CI. | GitHub Actions in trije testi Playwright. | Lokalno so uspeli vsi trije. Namerno napačna primerjava nazivov je sprožila napako testa vrstnega reda. |
+| 18. 12. 2026 | Codex | Objavi stran po uspešnih testih. | Ločen korak za GitHub Pages. | [Zagoni CI/CD](https://github.com/0zB0/dnevnik-dogodkov/actions/workflows/ci.yml) |
 
 ## Samodejno preverjanje
 
-[GitHub Actions](https://github.com/0zB0/dnevnik-dogodkov/actions/workflows/ci.yml) ob potisku na `main` ali pull requestu za `main` preveri sintakso JavaScripta in zažene tri teste v Chromiumu. Zagon je mogoč tudi ročno. Aplikacija se ne objavi.
+[GitHub Actions](https://github.com/0zB0/dnevnik-dogodkov/actions/workflows/ci.yml) ob potisku na `main` ali pull requestu za `main` preveri sintakso JavaScripta in zažene tri teste v Chromiumu. Zagon je mogoč tudi ročno. Po uspešnih testih na `main` se ob potisku ali ročnem zagonu objavi [Dnevnik dogodkov](https://0zb0.github.io/dnevnik-dogodkov/). Pull requesti zaženejo samo teste.
 
 Za lokalne teste potrebuješ Node.js 24 in Python 3. Playwright sam zažene lokalni strežnik na vratih 4173.
 
