@@ -55,3 +55,13 @@ Kdor GitHuba res ne more uporabljati, odda ZIP s popravljenimi datotekami in izp
 ## Licenca
 
 MIT – glejte `LICENSE`.
+
+## Delovni zapisi za Vajo A
+
+[Opis aplikacije](CONTEXT.md) · [Načrt in preizkusi](docs/plans/active/2026-12-18_vaja-a.md) · [Zgodovina sprememb](commit_zgodovina/)
+
+### Dnevnik rabe AI
+
+| Datum | Orodje | Povzetek poziva | Prevzeto | Preverjanje |
+|---|---|---|---|---|
+| 18. 12. 2026 | Codex | Ustvari zasebno kopijo, razloži aplikacijo in uredi dokumentacijo. | Kopija, opis vzrokov napak in načrt preizkusov. | Codex je primerjal veji na GitHubu, pregledal HTML in JS ter preveril povezave. Preizkusi v brskalniku še sledijo. |
