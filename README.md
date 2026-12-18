@@ -40,7 +40,7 @@ Tukaj v README (ikona svinčnika) izpolnite tabelo:
 
 | Napaka | Vzrok | Popravek | Kako sem preveril |
 | --- | --- | --- | --- |
-| 1 | | | |
+| 1 | `.seznam` išče razred, seznam pa ima ID. | Uporabi `#seznam` v `querySelector()`. | Odpri prazno stran in dodaj A → Števec 0 → 1, prikazan je `20. 12. 2026 – A` brez napake pri izrisu. |
 | 2 | | | |
 | 3 | | | |
 
@@ -65,3 +65,4 @@ MIT – glejte `LICENSE`.
 | Datum | Orodje | Povzetek poziva | Prevzeto | Preverjanje |
 |---|---|---|---|---|
 | 18. 12. 2026 | Codex | Ustvari zasebno kopijo, razloži aplikacijo in uredi dokumentacijo. | Kopija, opis vzrokov napak in načrt preizkusov. | Codex je primerjal veji na GitHubu, pregledal HTML in JS ter preveril povezave. Preizkusi v brskalniku še sledijo. |
+| 18. 12. 2026 | Codex | Izvedi in dokumentiraj korak 1 po načrtu. | Uporabi `#seznam` v `querySelector()`. | Chromium prek Playwright. [Odpri prazno stran in dodaj A](commit_zgodovina/2026-12-18_17-38_seznam.md) |
