@@ -1,5 +1,7 @@
 # Dnevnik dogodkov – vaja A: Beri, zaženi, spremeni
 
+**Izvirni repozitorij** · [cinzat/dnevnik-dogodkov](https://github.com/cinzat/dnevnik-dogodkov)
+
 > **Rešitev** · Vse tri napake so odpravljene. Neobvezna lokacija se shrani skupaj z dogodkom. [Rezultati preverjanj](#4-zapišite-kaj-ste-naredili) so v tabeli spodaj.
 
 ## Izvirna navodila za vajo
