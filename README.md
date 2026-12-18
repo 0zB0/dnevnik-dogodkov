@@ -69,7 +69,7 @@ MIT – glejte `LICENSE`.
 | Datum | Orodje | Povzetek poziva | Prevzeto | Preverjanje |
 |---|---|---|---|---|
 | 18. 12. 2026 | Codex | Ustvari zasebno kopijo, razloži aplikacijo in uredi dokumentacijo. | Kopija, opis vzrokov napak in načrt preizkusov. | Codex je primerjal veji na GitHubu, pregledal HTML in JS ter preveril povezave. Takrat aplikacija še ni bila preizkušena. |
-| 18. 12. 2026 | Codex | Izvedi in dokumentiraj korak 1 po načrtu. | Uporabi `#seznam` v `querySelector()`. | Chromium prek Playwright. [Odpri prazno stran in dodaj A](commit_zgodovina/2026-12-18_17-38_seznam.md) |
+| 18. 12. 2026 | Codex | Izvedi in dokumentiraj korak 1 po načrtu. | Uporabi `#seznam` v `querySelector()`. | Chromium prek Playwright. [Odpri prazno stran in dodaj A](commit_zgodovina/2026-12-18_17-38_seznam_tezava%201.md) |
 | 18. 12. 2026 | Codex | Izvedi in dokumentiraj korak 2 po načrtu. | Pred zapisom uporabi `JSON.stringify(dogodki)`. | Chromium prek Playwright. [Dodaj A, osveži, izbriši in znova osveži](commit_zgodovina/2026-12-18_17-38_shramba.md) |
 | 18. 12. 2026 | Codex | Izvedi in dokumentiraj korak 3 po načrtu. | Primerjaj `a.datum` in `b.datum` v obliki `YYYY-MM-DD`. | Chromium prek Playwright. [Dodaj A za 20. 12. 2026 in Z za 19. 12. 2026](commit_zgodovina/2026-12-18_17-38_datum.md) |
 | 18. 12. 2026 | Codex | Izvedi in dokumentiraj korak 4 po načrtu. | Dodaj polje Lokacija in njegovo vrednost shrani ter prikaži ob dogodku. | Chromium prek Playwright. [Vnesi Maribor, osveži in preveri še starejši zapis](commit_zgodovina/2026-12-18_17-38_lokacija.md) |
