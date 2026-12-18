@@ -1,0 +1,10 @@
+{
+  "name": "dnevnik-dogodkov",
+  "private": true,
+  "scripts": {
+    "test": "node --check script.js && playwright test tests"
+  },
+  "devDependencies": {
+    "@playwright/test": "1.66.1"
+  }
+}

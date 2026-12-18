@@ -73,3 +73,16 @@ MIT – glejte `LICENSE`.
 | 18. 12. 2026 | Codex | Izvedi in dokumentiraj korak 2 po načrtu. | Pred zapisom uporabi `JSON.stringify(dogodki)`. | Chromium prek Playwright. [Dodaj A, osveži, izbriši in znova osveži](commit_zgodovina/2026-12-18_17-38_shramba.md) |
 | 18. 12. 2026 | Codex | Izvedi in dokumentiraj korak 3 po načrtu. | Primerjaj `a.datum` in `b.datum` v obliki `YYYY-MM-DD`. | Chromium prek Playwright. [Dodaj A za 20. 12. 2026 in Z za 19. 12. 2026](commit_zgodovina/2026-12-18_17-38_datum.md) |
 | 18. 12. 2026 | Codex | Izvedi in dokumentiraj korak 4 po načrtu. | Dodaj polje Lokacija in njegovo vrednost shrani ter prikaži ob dogodku. | Chromium prek Playwright. [Vnesi Maribor, osveži in preveri še starejši zapis](commit_zgodovina/2026-12-18_17-38_lokacija.md) |
+| 18. 12. 2026 | Codex | Dodaj preprost CI. | GitHub Actions in trije testi Playwright. | Lokalno so uspeli vsi trije. Namerno napačna primerjava nazivov je sprožila napako testa vrstnega reda. |
+
+## Samodejno preverjanje
+
+[GitHub Actions](https://github.com/0zB0/dnevnik-dogodkov/actions/workflows/ci.yml) ob potisku na `main` ali pull requestu za `main` preveri sintakso JavaScripta in zažene tri teste v Chromiumu. Zagon je mogoč tudi ročno. Aplikacija se ne objavi.
+
+Za lokalne teste potrebuješ Node.js 24 in Python 3. Playwright sam zažene lokalni strežnik na vratih 4173.
+
+```sh
+npm ci
+npx playwright install --only-shell chromium
+npm test
+```
